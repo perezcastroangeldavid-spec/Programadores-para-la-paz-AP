@@ -1,0 +1,10 @@
+Pregunta 5 
+Respuesta 
+
+Algoritmo 
+1. Buscar la información 
+2. Revisar la fuente de la información 
+3. Confirmación de la noticia 
+4. Analizar la intención fundada en el contenido 
+5. Analizar el contenido buscando su objetivo 
+6. Compartir la respectiva información
